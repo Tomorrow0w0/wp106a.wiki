@@ -1,4 +1,4 @@
-Welcome to the wp106a wiki!
+* 第一週筆記
 * 了解electron.js跨平台視窗程式及工具
    * Visual Studio 2017
    * node.js 
