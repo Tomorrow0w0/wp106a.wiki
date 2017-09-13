@@ -3,4 +3,4 @@ Welcome to the wp106a wiki!
    * Visual Studio 2017
    * node.js 
 * 參考
-   1. [Electron教學] http://hialan2010.blogspot.tw/2016/01/electron-react-javascript.html
+   1. {Electron教學} http://hialan2010.blogspot.tw/2016/01/electron-react-javascript.html
