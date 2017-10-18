@@ -1,3 +1,4 @@
+未上課，copy小恐龍筆記
 var 會自動提升到區塊的最前面，造成後宣告先使用
 ```js
 var file = dialog.showOpenDialog(
